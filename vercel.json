@@ -1,0 +1,6 @@
+{
+    "buildCommand": "cd kgs_vite_temp && npm run build",
+    "outputDirectory": "kgs_vite_temp/dist",
+    "devCommand": "cd kgs_vite_temp && npm run dev",
+    "installCommand": "cd kgs_vite_temp && npm install"
+}
